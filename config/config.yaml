@@ -1,0 +1,12 @@
+project:
+  name: credit-risk-assessment-research
+  random_seed: 42
+
+data:
+  path: data/raw/german_credit.csv
+  target_column: credit_risk_source
+  positive_label: 2
+  test_size: 0.2
+
+# The dataset is not downloaded by the application. Update the path and target
+# settings only after checking the provenance and label meanings of your CSV.
